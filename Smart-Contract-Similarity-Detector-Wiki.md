@@ -17,5 +17,5 @@
 
    > Experience: C/C++, Java, JavaScript/TypeScript, HTML/CSS, Python, SQL, ReactJS, NextJS
 
-* Simin Chen (Course Staff Supervisor)
+* Simin Chen - Course Staff Supervisor
    > Email: simin.chen@utdallas.edu
