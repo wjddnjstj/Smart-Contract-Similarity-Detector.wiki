@@ -1,21 +1,9 @@
-# Welcome to the Smart Contract Similarity Detector Wiki!
+# Team Members and Experience:
 
-## Team Members and Experience:
+| Name | Email | Experience |
+| --- | --- | --- |
+| Junaid Hashmi | jsh171030@utdallas.edu | C/C++, Java, Go, Python, Tcl, bash, SQL, Git/SVN, VSCode, Linux, Unix, Windows |
+| Miao Miao | mxm190091@utdallas.edu | Java, JavaScript, C/C++, Swift |
+| Jeongwon Seo | jxs170012@utdallas.edu | C/C++, Java, JavaScript/TypeScript, HTML/CSS, Python, SQL, ReactJS, NextJS |
 
-* Junaid Hashmi
-   > Email: jsh171030@utdallas.edu
-
-   > Experience: C/C++, Java, Go, Python, Tcl, bash, SQL, Git/SVN, VSCode, Linux, Unix, Windows
-
-* Miao Miao
-   > Email: mxm190091@utdallas.edu
-
-   > Experience: Java, JavaScript, C/C++, Swift
-
-* Jeongwon Seo
-   > Email: jxs170012@utdallas.edu
-
-   > Experience: C/C++, Java, JavaScript/TypeScript, HTML/CSS, Python, SQL, ReactJS, NextJS
-
-* Simin Chen - Course Staff Supervisor
-   > Email: simin.chen@utdallas.edu
+\* Simin Chen (simin.chen@utdallas.edu) - Course Staff Supervisor
