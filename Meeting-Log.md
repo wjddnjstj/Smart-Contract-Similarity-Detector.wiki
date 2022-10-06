@@ -1,144 +1,130 @@
-### Week 1 
+# Week 1 
 
-1. Meeting minutes: meeting 1, iteration 1 of # 
+### 1. Meeting minutes: meeting 1, iteration 1 of \#
 
-   Date: 09/16/2022 (Friday), 10AM, CST 
-   In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi 
-   Target: Breakdown tasks and meet with Simin (staff supervisor) 
-   Idea: Understanding what needs to be done by next week  
-   Implementation: Set up Github repository and grant access as collaborators to stakeholders 
-   Action Item: Complete setting up Wiki page on Github by tonight; responsibility Jeongwon 
-   Action Item: Set up environments (solc, radare2) by the weekend; responsibility all team members 
-   Action Item: Start implementation of translating input into bytecode before our next meeting (TBD); responsibility all team members 
-   Total Meeting Time: 10AM – 12PM 
-   Commit: None 
+* Date: 09/16/2022 (Friday), 10AM, CST <br>
+* In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi <br>
+* Target: Breakdown tasks and meet with Simin (staff supervisor) <br>
+* Idea: Understanding what needs to be done by next week  <br>
+* Implementation: Set up Github repository and grant access as collaborators to stakeholders <br>
+* Action Item: Complete setting up Wiki page on Github by tonight; responsibility Jeongwon <br>
+* Action Item: Set up environments (solc, radare2) by the weekend; responsibility all team members <br>
+* Action Item: Start implementation of translating input into bytecode before our next meeting (TBD); responsibility all team members <br>
+* Total Meeting Time: 10AM – 12PM <br>
+* Commit: None <br>
+
+### 2. Meeting minutes: meeting 2, iteration 1 of \# 
+
+* Date: 09/22/2022 (Thursday), 2PM, CST <br>
+* In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Simin Chen <br>
+* Target: Review existing scripts, work_flow, and tasks to be done for improving scripts <br>
+* Idea: Understanding overall tool environment and automation setup <br>
+* Implementation: Setup copy of scripts on our machines, install python libraries, and test setup <br>
+* Action Item: Obtain baseline scripts from Simin <br>
+* Action Item: Install python libraries; responsibility all team members <br>
+* Action Item: Test setup; responsibility all team members <br>
+* Total Meeting Time: 2PM - 3PM <br>
+* Commit: None <br>
+
 ***
 
-2. Meeting minutes: meeting 2, iteration 1 of # 
+# Week 2 
 
-Date: 09/22/2022 (Thursday), 2PM, CST 
+### Meeting minutes: meeting 1, iteration 2 of \# 
 
-In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Simin Chen 
+* Date: 09/23/2022 (Friday), 10AM, CST <br>
+* In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Dr. Wei Yang <br>
+* Target: Sync up project progress with the stakeholder and set weekly meeting schedules <br>
+* Idea: Break down tasks for the following week <br>
+* Action Item: Optimization Method and Display Error Message via pair programming; responsibility Miao <br>
+* Action Item: Research Solc –help menu and implement script for parsing opcode and operands; responsibility Jeongwon <br>
+* Action Item: Write a function to reformat bin and bin-runtime; responsibility Junaid <br>
+* We plan on starting pair programming this upcoming Saturday (9/24/2022) <br>
+* Total Meeting Time: 10AM - 12PM <br>
+* Commit: None <br>
 
-Target: Review existing scripts, work_flow, and tasks to be done for improving scripts 
+### Meeting minutes: meeting 2, iteration 2 of \# 
 
-Idea: Understanding overall tool environment and automation setup 
+* Date: 09/25/2022 (Sunday), 5PM, CST 
+* In Attendance: Jeongwon Seo, Miao Miao 
+* Target: Set up Github Repository, discuss the implementation logic of the project, start pair programming to implement refactoring of the methods (prepare_data.py) 
+* Idea: Build a starting foundation of the project 
+* Implementation: Look through the required Python libraries and install them using PyCharm 
+* Implementation: Start refactoring compile_source_project method to implement optimization via pair programming = Miao (driver), Jeongwon and Junaid (observers) using MS Teams 
+* Action Item: Start working on our individual tasks regarding the script 
+* Total Meeting Time: 5PM-8PM 
+* Commit:
+    * d0de5a855853325e40d5702631166bd234edaa24 
+    * F2dd6c2acb1059b3c9c0097b8cbdc31597b9fcb4 
+    * 1a8093069c919fc1bf5332dff170edec4a0c0dae 
 
-Implementation: Setup copy of scripts on our machines, install python libraries, and test setup 
+### Meeting minutes: meeting 3 iteration 2 of \# 
 
-Action Item: Obtain baseline scripts from Simin 
+* Date: 09/29/2022 (Thursday), 2PM, CST <br>
+* In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Simin Cheng <br>
+* Target: Sync up project progress with the stakeholder and discuss tasks of the following week <br>
+* Idea: Make sure the team is getting the tasks done on time and on schedule. Get approval from the stakeholder <br>
+* Action Item: Make changes to error log --> produce CSV: input, output, error in logfile to show a quick status to the user; responsibility Miao <br>
+* Action Item: Make changes to reformatting opcode --> use decomplile.py file as a dictionary when parsing through the generated opcode for formatting; responsibility Jeongwon <br>
+* Action Item: Familiarize ourselves with scripts related to converting from binary code to opcode; responsibility all team members <br>
+* Action Item: Read the additional documents provided by Simin regarding vectorization; responsibility all team members <br>
+* Total Meeting Time: 2PM-3PM <br>
+* Commit: None <br>
 
-Action Item: Install python libraries; responsibility all team members 
+***
 
-Action Item: Test setup; responsibility all team members 
+# Week 3 
 
-Total Meeting Time: 2PM - 3PM 
+### Meeting minutes: meeting 1, iteration 3 of \# 
+* Date: 09/30/2022 (Friday), 10AM, CST <br>
+* In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Dr. Wei Yang <br>
+* Target: Sync up project progress with the stakeholder and set weekly meeting schedules <br>
+* Idea: Break down tasks for the following week <br>
+* Action Item: Optimization Method and Display Error Message via pair programming; responsibility Miao <br>
+* Action Item: Research Solc –help menu and implement script for parsing opcode and operands; responsibility Jeongwon <br>
+* Action Item: Write a function to reformat bin and bin-runtime; responsibility Junaid <br>
+* We plan on starting pair programming this upcoming Saturday (9/24/2022) <br>
+* Total Meeting Time: 10AM - 12PM <br>
+* Commit: None <br>
 
-Commit: None 
+### Meeting minutes: meeting 2, iteration 3 of \# 
+* Date: 10/01/2022 (Saturday), 2PM, CST <br>
+* In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi <br>
+* Target: Pair programming to write a function to reformat bin and bin-runtime in utils.py file <br>
+* Idea: Refactoring code for the project <br>
+* In this meeting, Junaid was the driver while Miao and Jeongwon were the observers for the pair programming session <br>
+* Action Item: Ask the stakeholder how to refactor the overall script in order to automate the hardcoded process of .bin to .bin.bin conversion using rax2; responsibility Junaid <br>
+* Total Meeting Time: 2PM - 4PM <br>
+* Commit: None <br>
+* Note: We will have a commit pushed as soon as we talk to our stakeholder regarding our issues and confusions
 
-Page Break
- 
+### Meeting minutes: meeting 3, iteration 3 of \# 
+* Date: 10/06/2022 (Thursday), 2PM, CST <br>
+* In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi <br>
+* Target: Pair programming to implement a function to reformat compiled .opcode files <br>
+* Target: To sync up with each other and resolve any confusions regarding the reading materials and prepared questions to ask the stakeholder tomorrow (10/07/2022) <br>
+* Idea: Refactoring code for the project <br>
+* Action Item: Meet with the stakeholder tomorrow in class (10/07/2022 @ 12PM) to resolve any confusions <br>
+* Action Item: break down tasks for the following week <br>
+* Total Meeting Time: 2PM - 4PM <br>
+* Commit: 
+    * 1a15075ed8f759b4fc1574428174902910bd3621
+    * 5bb95d64c1bcce256298a1096a8db045723124e1 <br>
+* Additional Commits to Merge PRs:
+    * de5289f75aec1a8fdffae87d3eb609205d6d2f12
+    * c9af22e021dde4bfda352728c254740b2a5d9d07 <br>
 
-Week 2 
+# Week 4
 
-Meeting minutes: meeting 1, iteration 2 of # 
-
-Date: 09/23/2022 (Friday), 10AM, CST 
-
-In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Dr. Wei Yang 
-
-Target: Sync up project progress with the stakeholder and set weekly meeting schedules 
-
-Idea: Break down tasks for the following week 
-
-Action Item: Optimization Method and Display Error Message via pair programming; responsibility Miao  
-
-Action Item: Research Solc –help menu and implement script for parsing opcode and operands; responsibility Jeongwon  
-
-Action Item: Write a function to reformat bin and bin-runtime; responsibility Junaid 
-
-We plan on starting pair programming this upcoming Saturday (9/24/2022) 
-
-Total Meeting Time: 10AM - 12PM 
-
-Commit: None 
-
- 
-
-Meeting minutes: meeting 2, iteration 2 of # 
-
-Date: 09/25/2022 (Sunday), 5PM, CST 
-
-In Attendance: Jeongwon Seo, Miao Miao 
-
-Target: Set up Github Repository, discuss the implementation logic of the project, start pair programming to implement refactoring of the methods (prepare_data.py) 
-
-Idea: Build a starting foundation of the project 
-
-Implementation: Look through the required Python libraries and install them using PyCharm 
-
-Implementation: Start refactoring compile_source_project method to implement optimization via pair programming = Miao (driver), Jeongwon and Junaid (observers) using MS Teams 
-
-Action Item: Start working on our individual tasks regarding the script 
-
-Total Meeting Time: 5PM-8PM 
-
-Commit:  
-
-d0de5a855853325e40d5702631166bd234edaa24 
-
-F2dd6c2acb1059b3c9c0097b8cbdc31597b9fcb4 
-
-1a8093069c919fc1bf5332dff170edec4a0c0dae 
-
-Meeting minutes: meeting 3 iteration 2 of # 
-
-Date: 09/29/2022 (Thursday), 2PM, CST 
-
-In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Simin Cheng 
-
-Target: Sync up project progress with the stakeholder and discuss tasks of the following week 
-
-Idea: Make sure the team is getting the tasks done on time and on schedule. Get approval from the stakeholder 
-
-Action Item: Make changes to error log --> produce CSV: input, output, error in logfile to show a quick status to the user; responsibility Miao 
-
-Action Item: Make changes to reformatting opcode --> use decomplile.py file as a dictionary when parsing through the generated opcode for formatting; responsibility Jeongwon 
-
-Action Item: Familiarize ourselves with scripts related to converting from binary code to opcode; responsibility all team members 
-
-Action Item: Read the additional documents provided by Simin regarding vectorization; responsibility all team members 
-
-Total Meeting Time: 2PM-3PM 
-
-Commit: None 
-
- 
-
-Week 3 
-
-Meeting minutes: meeting 1, iteration 1 of # 
-
-Date: 09/30/2022 (Friday), 10AM, CST 
-
-In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Dr. Wei Yang 
-
-Target: Sync up project progress with the stakeholder and set weekly meeting schedules 
-
-Idea: Break down tasks for the following week 
-
-Action Item: Optimization Method and Display Error Message via pair programming; responsibility Miao  
-
-Action Item: Research Solc –help menu and implement script for parsing opcode and operands; responsibility Jeongwon  
-
-Action Item: Write a function to reformat bin and bin-runtime; responsibility Junaid 
-
-We plan on starting pair programming this upcoming Saturday (9/24/2022) 
-
-Total Meeting Time: 10AM - 12PM 
-
-Commit: None 
-
- 
+### Meeting minutes: meeting 1, iteration 4 of \# 
+* Date: 10/07/2022 (Friday), TIME, CST <br>
+* In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi <br>
+* Target: <br>
+* Target:  <br>
+* Idea:  <br>
+* Action Item:  <br>
+* Action Item:  <br>
+* Total Meeting Time:  <br>
+* Commit: <br>
 
  
