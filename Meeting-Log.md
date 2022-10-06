@@ -82,6 +82,7 @@
 * Idea: Break down tasks for the following week <br>
 * Action Item: Optimization Method and Display Error Message via pair programming; responsibility Miao <br>
 * Action Item: Research Solc –help menu and implement script for parsing opcode and operands; responsibility Jeongwon <br>
+* Action Item: Raise issue on github/solidity for formatting opcode automatically --> However, the answers did not help and we decided to manually create a method of our own for the scope of this project <br>
 * Action Item: Write a function to reformat bin and bin-runtime; responsibility Junaid <br>
 * We plan on starting pair programming this upcoming Saturday (9/24/2022) <br>
 * Total Meeting Time: 10AM - 12PM <br>
