@@ -1,5 +1,3 @@
-# Team Members and Experience:
-
 | Name | Email | Experience |
 | --- | --- | --- |
 | Junaid Hashmi | jsh171030@utdallas.edu | C/C++, Java, Go, Python, Tcl, bash, SQL, Git/SVN, VSCode, Linux, Unix, Windows |
