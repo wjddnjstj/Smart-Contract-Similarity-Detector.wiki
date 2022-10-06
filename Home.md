@@ -4,7 +4,7 @@ Welcome to the Smart-Contract-Similarity-Detector wiki!
 
 * [Team Members and Experience](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/wiki/Smart-Contract-Similarity-Detector-Wiki#team-members-and-experience)
 
-* [Meeting Log]
+* [Meeting Log](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/wiki/Meeting-Log)
 
 **Documentations**
 
