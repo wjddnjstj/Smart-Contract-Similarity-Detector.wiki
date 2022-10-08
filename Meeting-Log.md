@@ -118,14 +118,13 @@
 # Week 4
 
 ### Meeting minutes: meeting 1, iteration 4 of \# 
-* Date: 10/07/2022 (Friday), TIME, CST <br>
-* In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi <br>
-* Target: <br>
-* Target:  <br>
+* Date: 10/07/2022 (Friday), 10:30AM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Simin Chen <br>
+* Target: Discuss any questions regarding the codebase <br>
 * Idea:  <br>
 * Action Item:  <br>
 * Action Item:  <br>
-* Total Meeting Time:  <br>
-* Commit: <br>
+* Total Meeting Time: 10:30AM = 12PM <br>
+* Commit: None <br>
 
  
