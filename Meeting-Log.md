@@ -96,7 +96,8 @@
 * In this meeting, Junaid was the driver while Miao and Jeongwon were the observers for the pair programming session <br>
 * Action Item: Ask the stakeholder how to refactor the overall script in order to automate the hardcoded process of .bin to .bin.bin conversion using rax2; responsibility Junaid <br>
 * Total Meeting Time: 2PM - 4PM <br>
-* Commit: None <br>
+* Commit: 
+    * 341b3a999622b0dda328257434ca0b3ce99e31e9 <br>
 * Note: We will have a commit pushed as soon as we talk to our stakeholder regarding our issues and confusions
 
 ### Meeting minutes: meeting 3, iteration 3 of \# 
@@ -123,8 +124,8 @@
 * Target: Meet Simin to address project questions and structure <br>
 * Idea:  Clarify coding structure and set next week goals<br>
 * Action Item:  Move current functions into Smart Contract Class<br>
-* Action Item:  Start work on similary comparison code<br>
-* Total Meeting Time: 10:30AM = 12PM <br>
+* Action Item:  Start work on similarity comparison code<br>
+* Total Meeting Time: 10:30AM - 12PM <br>
 * Commit: None <br>
 
  
