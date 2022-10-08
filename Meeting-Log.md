@@ -120,10 +120,10 @@
 ### Meeting minutes: meeting 1, iteration 4 of \# 
 * Date: 10/07/2022 (Friday), 10:30AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Simin Chen <br>
-* Target: Discuss any questions regarding the codebase <br>
-* Idea:  <br>
-* Action Item:  <br>
-* Action Item:  <br>
+* Target: Meet Simin to address project questions and structure <br>
+* Idea:  Clarify coding structure and set next week goals<br>
+* Action Item:  Move current functions into Smart Contract Class<br>
+* Action Item:  Start work on similary comparison code<br>
 * Total Meeting Time: 10:30AM = 12PM <br>
 * Commit: None <br>
 
