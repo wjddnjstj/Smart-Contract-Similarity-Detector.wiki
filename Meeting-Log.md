@@ -128,6 +128,8 @@
 * Action Item:  Start work on similarity comparison code <br>
 * Total Meeting Time: 10:30AM - 12PM <br>
 * Commit: None <br>
+* Additional Commits to Merge PRs: 
+    * 5ae1abd63d0ea4c8550e4e306634f54e83729ea6 <br>
 
 ### Meeting minutes: meeting 2, iteration 4 of \# 
 * Date: 10/08/2022 (Saturday), 2PM, CST <br>
@@ -153,4 +155,8 @@
     * a1c3d8d52b59763ce0934167ae5eaab95148eb7e
     * fceb9d7a6ca8a5eb6d194c179ddb88291ced7c99 <br>
 
+### Meeting minutes: meeting 3, iteration 4 of \# 
+* Date: 10/13/2022 (Thursday), 2PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Simin Chen <br>
+* 
  
