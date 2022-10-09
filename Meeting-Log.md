@@ -122,10 +122,35 @@
 * Date: 10/07/2022 (Friday), 10:30AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Simin Chen <br>
 * Target: Meet Simin to address project questions and structure <br>
-* Idea:  Clarify coding structure and set next week goals<br>
-* Action Item:  Move current functions into Smart Contract Class<br>
-* Action Item:  Start work on similarity comparison code<br>
+* Idea:  Clarify coding structure and set next week goals <br>
+* Action Item: Hold a meeting to set up all project related code files and their structure <br>
+* Action Item:  Move current functions into Smart Contract Class <br>
+* Action Item:  Start work on similarity comparison code <br>
 * Total Meeting Time: 10:30AM - 12PM <br>
 * Commit: None <br>
+
+### Meeting minutes: meeting 2, iteration 4 of \# 
+* Date: 10/08/2022 (Saturday), 2PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
+* Target: To break down this week's tasks and re-establish Github repository <br>
+* Idea: Sync-up with team members to ensure everyone understands current progress <br>
+* Implementation: Re-establishing github repository on a new project structure discussed with Simin yesterday => Smart Contract and DB Classes
+* Action Item:  Familiarize existing scripts and fully understand what a CFG is and its corresponding instructions. <br>
+* Action Item:  Re-establish github repository on new project structure <br>
+    * Junaid: 
+        1. Check in Smart Contract and DB Class Skeleton file into repo
+        2. Move.bin converter function into Smart Contract class
+        3. Add a template config file into git repo <br>
+    * Miao: 
+        1. Move log functionality into Smart-Contract class <br>
+    * Jeongwon: 
+        1. Move assembly formatter code into Smart-Contract class <br>
+* Action Item: Revisit Word2Vec, Doc2Vec, and ASM2Vec papers provided by Simin <br>
+* Action Item: Go over train_model.py and learn gensim package features <br>
+* Total Meeting Time: 2PM - 4PM <br>
+* Commit: 
+    * 382a37066e8dc94e7a5fb804f2032760be674866
+    * a1c3d8d52b59763ce0934167ae5eaab95148eb7e
+    * fceb9d7a6ca8a5eb6d194c179ddb88291ced7c99 <br>
 
  
