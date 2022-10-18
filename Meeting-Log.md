@@ -1,6 +1,6 @@
 # Week 1 
 
-### 1. Meeting minutes: meeting 1, iteration 1 of \#
+### Meeting minutes: meeting 1, iteration 1 of \#
 
 * Date: 09/16/2022 (Friday), 10AM, CST <br>
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi <br>
@@ -13,7 +13,7 @@
 * Total Meeting Time: 10AM – 12PM <br>
 * Commit: None <br>
 
-### 2. Meeting minutes: meeting 2, iteration 1 of \# 
+### Meeting minutes: meeting 2, iteration 1 of \# 
 
 * Date: 09/22/2022 (Thursday), 2PM, CST <br>
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Simin Chen <br>
