@@ -119,14 +119,14 @@
 # Week 4
 
 ### Meeting minutes: meeting 1, iteration 4 of \# 
-* Date: 10/07/2022 (Friday), 10:30AM, CST <br>
+* Date: 10/07/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Simin Chen <br>
 * Target: Meet Simin to address project questions and structure <br>
-* Idea:  Clarify coding structure and set next week goals <br>
+* Idea: Clarify coding structure and set next week goals <br>
 * Action Item: Hold a meeting to set up all project related code files and their structure <br>
 * Action Item:  Move current functions into Smart Contract Class <br>
 * Action Item:  Start work on similarity comparison code <br>
-* Total Meeting Time: 10:30AM - 12PM <br>
+* Total Meeting Time: 10AM - 12PM <br>
 * Commit: None <br>
 * Additional Commits to Merge PRs: 
     * 5ae1abd63d0ea4c8550e4e306634f54e83729ea6 <br>
@@ -155,8 +155,58 @@
     * a1c3d8d52b59763ce0934167ae5eaab95148eb7e
     * fceb9d7a6ca8a5eb6d194c179ddb88291ced7c99 <br>
 
-### Meeting minutes: meeting 3, iteration 4 of \# 
-* Date: 10/13/2022 (Thursday), 2PM, CST <br>
-* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Simin Chen <br>
-* 
- 
+# Week 5
+
+### Meeting minutes: meeting 1, iteration 5 of \# 
+* Date: 10/14/2022 (Friday), 10AM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
+* Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
+* Idea: Receive any feedback to make sure the project is moving in the right direction <br>
+* Action Item: Wait for Simin's response to the questions we came up with regarding our understanding of the readings and concepts <br>
+* Action Item: Wait for additional feedback regarding our newly refactored codebase <br>
+* Action Item: Have an additional meeting in the afternoon to pair program the preliminary function of asm_2_vec <br>
+* Total Meeting Time: 10AM - 11AM <br>
+* Commit: None <br>
+
+### Meeting minutes: meeting 2, iteration 5 of \# 
+* Date: 10/14/2022 (Friday), 7PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
+* Target: Implement asm_2_vec function (pair programming - driver: Miao Miao, observers: Jeongwon Seo, Junaid Hashmi) <br>
+* Idea: Start making progress on the implementation based on the newly reformed codebase <br>
+* Implementation: Implement a preliminary asm_2_vec function and make sure it produces the correct set out output files <br>
+* Action Item: Hold another meeting on Sunday to:
+    * Go over our understanding of the reading materials
+    * Discuss and create weekly tasks <br>
+* Total Meeting Time: 7PM - 9PM <br>
+* Commit: 
+    * cdaa70d9f5d79f0a8c52331ec457a95bb5671dec
+* Additional Commit to Merge PR:
+    * 87f6789159edebf3f8c86554e6d95a0297e1f6e1
+
+### Meeting minutes: meeting 3, iteration 5 of \#
+* Date: 10/16/2022 (Sunday), 2PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
+* Target: To break down this week's tasks <br>
+* Idea: To set this week's goals to make good progress <br>
+* Action Item: Review section 4.2 of the ASM2VEC paper to gain a better understanding of how the model is trained by Tuesday October 18, 2022<br>
+* Action Item: Review test_model function by Tuesday October 18, 2022 <br>
+    * Take a closer look at the compute_sim function and understand the functionalities <br>
+    * Come up with any questions for further clarifications for Simin <br>
+* Action Item: Review data processing functions by Tuesday October 18, 2022 <br>
+    * Review to understand the functionalities of the make_dataset function <br>
+    * Review to understand the functionalities of split_data function <br>
+    * Come up with any questions for further clarifications for Simin <br>
+* Action Item: Set up a new meeting time with Simin on Tuesday to ask the compiled questions and sync up for the past two meetings that were missed <br>
+* Total Meeting Time: 2PM - 3PM <br>
+* Commit: None <br>
+
+### Meeting minutes: meeting 4, iteration 5 of \#
+* Date:
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
+* Target: 
+* Idea:
+* Action Item: 
+* Action Item: 
+* Action Item: 
+* Total Meeting Time:  <br>
+* Commit: None <br>
