@@ -214,6 +214,7 @@
     * 5e1a01ad238da850858c3cfd3036e78b733e53ab
 
 # Week 6
+
 ### Meeting minutes: meeting 1, iteration 6 of \# 
 * Date: 10/14/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
