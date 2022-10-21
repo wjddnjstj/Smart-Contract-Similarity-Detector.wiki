@@ -203,7 +203,7 @@
 ### Meeting minutes: meeting 4, iteration 5 of \#
 * Date: 10/20/2022 (Thursday), 2PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
-* Target: Pair programming to modify train_model and test_model functions in smart_contract.py and database.py files (pair programming - driver: Miao Miao, observers: Jeongwon Seo, Junaid Hashmi) <br>
+* Target: Pair programming to modify train_model and test_model functions in smart_contract.py and database.py files (pair programming - driver: Jeongwon Seo, observers: Miao Miao, Junaid Hashmi) <br>
 * Idea: To understand what the output of the values that represent the similarities of the inputs (testing data vs. training data) using the Doc2Vec model (gensim library) and how to implement one based on the concepts of asm2vec <br>
 * Implementation: Training and testing Doc2Vec model using the gensim library <br>
 * Action Item: Meet with Simin or Dr. Yang tomorrow to raise concerns and ask questions to proceed to the next steps <br>
