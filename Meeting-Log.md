@@ -151,9 +151,13 @@
 * Action Item: Go over train_model.py and learn gensim package features <br>
 * Total Meeting Time: 2PM - 4PM <br>
 * Commit: 
-    * 382a37066e8dc94e7a5fb804f2032760be674866
-    * a1c3d8d52b59763ce0934167ae5eaab95148eb7e
-    * fceb9d7a6ca8a5eb6d194c179ddb88291ced7c99 <br>
+    * 382a37066e8dc94e7a5fb804f2032760be674866 (Junaid)
+    * a1c3d8d52b59763ce0934167ae5eaab95148eb7e (Junaid)
+    * fceb9d7a6ca8a5eb6d194c179ddb88291ced7c99 (Junaid) 
+    * ccbb4d2dfd5d0ce81770dbe405f2959e34a71a05 (Jeongwon) 
+    * 5765ebfac63b2ef8a9f84c4131c5ae71c22c2653 (Miao) 
+* Additional Commit to Merge PR:
+    * 03772e4d8a48a6503e3664958f4f04d38c261d61 <br>
 
 # Week 5
 
