@@ -12,4 +12,4 @@ Welcome to the Smart-Contract-Similarity-Detector wiki!
 
 * [Notes on the Reading Materials](https://docs.google.com/document/d/1C6M97EPdBPJLLSZferLEoWS2jrezYDHY5WBy-B7-etI/edit?usp=sharing)
 
-* [List of Questions Regarding the Reading Materials](https://docs.google.com/document/d/1PzYb5nu6JCZe_KvwFakEhh_nxxq_xaN3Nm3UT8ZpcqI/edit?usp=sharing)
+* [List of Questions on the Reading Materials](https://docs.google.com/document/d/1PzYb5nu6JCZe_KvwFakEhh_nxxq_xaN3Nm3UT8ZpcqI/edit?usp=sharing)
