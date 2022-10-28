@@ -224,9 +224,63 @@
 * Date: 10/14/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
 * Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
-* Idea:  <br>
+* Idea: Receive any feedback to make sure the project is moving in the right direction <br>
+* Action Item: Prepare demo for next class <br>
+* Action Item: Meet with Simin (as soon as possible) to raise concerns and ask questions to proceed to the next steps <br>
+* Total Meeting Time: 10AM - 12PM <br>
+* Commit: None <br>
+
+### Meeting minutes: meeting 2, iteration 6 of \#
+* Date: 10/23/2022 (Sunday), 2PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
+* Target: Pair programming to: <br>
+    * Refactor Doc2Vec Methods <br>
+    * Move Opcode Files <br>
+* Idea: To separate the two different methods to validate which model is better <br>
+* Idea: To store the opcodes needed for the models in a separate directory for easier access <br>
+* Implementation: Create a new script for DOC2VEC methods to separate from ASM2VEC methods (modularization) <br>
+    * Pair Programming - Driver: Miao Miao, Observer: Jeongwon Seo & Junaid Hashmi
+* Implementation: Move opcodes into a new directory to be used as inputs and save opcodes under the corresponding projects <br>
+    * Pair Programming - Driver: Jeongwon Seo, Observer: Miao Miao & Junaid Hashmi
+* Action Item: Research the differences between ASM2VEC vs. DOC2VEC and understand the architecture <br>
+* Action Item: Implement ASM2VEC Library <br>
+* Action Item: Test to evaluate whether this method works or not (feasibility) <br>
+* Total Meeting Time: 2PM - 4PM <br>
+* Commit: 
+    * a7bc8fcbea7df650c44777f5316c999a72f06d66 (Modularize DOC2VEC from ASM2VEC)
+    * 7c60b17ae8a04ffa4508d6ce42362fc4ae78e71a (Move Opcode)
+* Additional Commit to Merge PR:
+    * b1a3074e696edf498dd151248d32a9390ae355d4
+    * 6ebdb72bcb9ef2b2191d59c17591f59558678c04
+
+### Meeting minutes: meeting 3, iteration 6 of \#
+* Date: 10/23/2022 (Sunday), 2PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
+* Target: Pair programming to improve the accuracy of similarity results <br>
+* Target: Prepare for the demo tomorrow and discuss future steps on how to make it even more accurate <br>
+* Idea: Filter out empty opcode files to improve accuracy of the similarity results <br>
+* Implementation: Create a static method remove_empty_files(dir_name) to filter <br>
+    * Pair Programming - Driver: Miao Miao, Observer: Jeongwon Seo & Junaid Hashmi <br>
+* Implementation: Test the results to validate by trying it with the optimized mode on and off <br>
+* Action Item: Modify configurations of the code by setting a boolean value to determine which method it should take to evaluate the similarity value <br>
+* Action Item: Use more examples to compare the similarities between the smart contracts <br>
+    * Function-level comparisons from the generated opcodes <br>
+    * Make minor changes to the source codes to validate whether our model is correct or not <br>
+* Action Item: Set up a meeting time with Simin <br>
+* Total Meeting Time: 2PM - 4PM <br>
+* Commit: 
+    * d4571d7078b97d3638bf01a352ca08738aecbbfc
+* Additional Commit to Merge PR:
+    * 912c20a250e005e9537fa3c6480d381673a57720
+
+# Week 7
+
+### Meeting minutes: meeting 1, iteration 7 of \# 
+* Date: 10/28/2022 (Friday), 10AM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
+* Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
+* Idea: Receive any feedback to make sure the project is moving in the right direction <br>
 * Action Item:  <br>
 * Action Item:  <br>
-* Action Item:  <br>
-* Total Meeting Time:  <br>
+* Total Meeting Time: 10AM - 12PM <br>
 * Commit: None <br>
