@@ -280,7 +280,59 @@
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
 * Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
 * Idea: Receive any feedback to make sure the project is moving in the right direction <br>
-* Action Item:  <br>
-* Action Item:  <br>
+* Idea: Give a demo to the class and receive feedback <br>
+* Action Item: Compare between optimized vs. non-optimized versions of solc compiler <br>
+* Action Item: Look into the source code itself more to understand why it was producing the wrong output <br>
 * Total Meeting Time: 10AM - 12PM <br>
 * Commit: None <br>
+
+### Meeting minutes: meeting 2, iteration 7 of \# 
+* Date: 11/02/2022 (Wednesday), 7PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
+* Target: Compare similarity statistics between DOC_2_VEC and ASM_2_VEC models <br>
+* Idea: Implement similarity comparison using asm2vec model <br>
+* Implementation: Integrate the preexisting algorithm of @oalieno [ASM_2_VEV](https://github.com/oalieno/asm2vec-pytorch) by using the functions provided by ASM_2_VEC pytorch library <br>
+    * Pair Programming - Driver: Miao Miao, Observer: Jeongwon Seo & Junaid Hashmi <br>
+* Action Item: Meet with Simin to update our progress and receive feedback <br>
+* Total Meeting Time: 7PM - 8PM <br>
+* Commit: d3ce86e2d1af1e5e3430d3aca6bcda44cc18c01e <br>
+* Additional Commit to Merge PR:<br>
+    * 7c089d30d064405e0842bbaf532196e6cba8eb98 <br>
+
+### Meeting minutes: meeting 3, iteration 7 of \# 
+* Date: 11/03/2022 (Thursday), 2PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Simin Chen <br>
+* Target: Update the stakeholder on our progress, receive feedback, and raise any concerns or questions that needed to be resolved <br>
+* Idea: Receive any feedback to make sure the project is moving in the right direction <br>
+* Idea: Understand what we have to do next week and break down tasks <br>
+* Action Item: Fine-Grained version of calculating similarities <br>
+    * Figure out why all opcodes are producing empty strings <br>
+    * Implement creation of cfg using radare2 <br>
+    * Test block-testing method to see whether that produces a better result <br>
+* Action Item: Compare Statistics of Optimization Using a New Dataset <br>
+    * Github Repository provided by Simin: https://github.com/PrCatch/etherscan-0815-0914 <br>
+    * Download datasets and separate it into training (80%) to testing (20%) from etherscan repository <br>
+    * For training and testing, compile them with optimized & non-optimized flags <br>
+    * Train the model using the training dataset <br>
+    * Given a block in optimized datset, find most similar in non-optimized dataset <br>
+    * Compute similarity detection accuracy <br>
+    * Also, compare the optimized vs non-optimized block (same block) to compute accuracy <br>
+* Total Meeting Time: 2PM - 4PM <br>
+* Commit: None <br>
+
+# Week 8
+
+### Meeting minutes: meeting 1, iteration 8 of \# 
+* Date: 11/04/2022 (Friday), 4:30PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
+* Target: Assign this week's tasks <br>
+* Target: Start pair programming on the implementation of CFG using radare2 <br>
+* Idea: Discuss what was talked about in class with Dr.Yang after giving a short demo <br>
+* Idea: Give a demo to the class and receive feedback <br>
+* Implementation: TO BE WRITTEN
+* Action Item: Do more block-testing and compare the results <br>
+* Total Meeting Time: 4:30PM - 6:30PM <br>
+* Commit: TO BE WRITTEN <br>
+* Additional Commit to Merge PR:<br>
+    * TO BE WRITTEN <br>
+
