@@ -333,8 +333,33 @@
 * Implementation: Output the opcode instructions based on different blocks instead of putting everything in one <br>
     * Pair Programming - Driver: Jeongwon Seo, Observer: Miao Miao & Junaid Hashmi <br>
 * Action Item: Do more block-testing and compare the results <br>
-* Total Meeting Time: 4:30PM - 6:30PM <br>
+* Total Meeting Time: 4:30PM - 7:00PM <br>
 * Commit: e77a99db33c387b03be800dbaea16d8cc0d9e7dc <br>
 * Additional Commit to Merge PR: <br>
     * 2f726de15d2ec2e1c76ff253b5e63f801062afd1 <br>
 
+### Meeting minutes: meeting 2, iteration 8 of \# 
+* Date: 11/0?/2022 (?), ?PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
+* Target: <br>
+* Idea: <br>
+* Implementation:  <br>
+    * Pair Programming -  <br>
+* Action Item:  <br>
+* Total Meeting Time:  <br>
+* Commit: <br>
+* Additional Commit to Merge PR:<br>
+    * <br>
+
+### Meeting minutes: meeting 3, iteration 8 of \# 
+* Date: 11/0?/2022 (?), ?PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
+* Target: <br>
+* Idea: <br>
+* Implementation:  <br>
+    * Pair Programming -  <br>
+* Action Item:  <br>
+* Total Meeting Time:  <br>
+* Commit: <br>
+* Additional Commit to Merge PR:<br>
+    * <br>
