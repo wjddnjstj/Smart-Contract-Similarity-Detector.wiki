@@ -329,10 +329,12 @@
 * Target: Start pair programming on the implementation of CFG using radare2 <br>
 * Idea: Discuss what was talked about in class with Dr.Yang after giving a short demo <br>
 * Idea: Give a demo to the class and receive feedback <br>
-* Implementation: TO BE WRITTEN
+* Implementation: Implement creation of CFG in utils.py script using radare2 <br>
+* Implementation: Output the opcode instructions based on different blocks instead of putting everything in one <br>
+    * Pair Programming - Driver: Jeongwon Seo, Observer: Miao Miao & Junaid Hashmi <br>
 * Action Item: Do more block-testing and compare the results <br>
 * Total Meeting Time: 4:30PM - 6:30PM <br>
-* Commit: TO BE WRITTEN <br>
-* Additional Commit to Merge PR:<br>
-    * TO BE WRITTEN <br>
+* Commit: e77a99db33c387b03be800dbaea16d8cc0d9e7dc <br>
+* Additional Commit to Merge PR: <br>
+    * 2f726de15d2ec2e1c76ff253b5e63f801062afd1 <br>
 
