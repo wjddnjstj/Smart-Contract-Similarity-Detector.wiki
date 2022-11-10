@@ -339,27 +339,55 @@
     * 2f726de15d2ec2e1c76ff253b5e63f801062afd1 <br>
 
 ### Meeting minutes: meeting 2, iteration 8 of \# 
-* Date: 11/0?/2022 (?), ?PM, CST <br>
+* Date: 11/06/2022 (Sunday), 8PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
-* Target: <br>
-* Idea: <br>
+* Target: Start second session of pair programming on reformatting ASM_2_Vec Implementation<br>
+* Idea: Complete assigned task <br>
+* Implementation: Change the flow of the ASM_2_VEC to compare block by block (block comparison/testing) <br>
+* Implementation: Reorganize output directory structure
+    * Pair Programming - Driver: Miao Miao, Observer: Jeongwon Seo & Junaid Hashmi <br> 
+* Action Item: Prepare to show Simin and Dr. Yang on Thursday and Friday <br>
+* Total Meeting Time: 8PM - 10PM <br>
+* Commit: 589f8a182d70266e47c2a768dff08f4339f7e7b1 <br>
+* Additional Commit to Merge PR:<br>
+    * b42bf9d7c457114333195d4ed12d7f7942122dd6 <br>
+
+### Meeting minutes: meeting 3, iteration 8 of \# 
+* Date: 11/09/2022 (Wednesday), 10PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
+* Target: Start third session of pair programming on comparing statistics of optimization using a new dataset <br>
+* Idea: Complete assigned task <br>
 * Implementation:  <br>
-    * Pair Programming -  <br>
-* Action Item:  <br>
-* Total Meeting Time:  <br>
+    * Download datasets and separate it into training (80%) to testing (20%) from etherscan repository <br>
+    * For training and testing, compile them with optimized & non-optimized flags <br>
+    * Train the model using the training dataset <br>
+    * Given a block in optimized datset, find most similar in non-optimized dataset <br>
+    * Compute similarity detection accuracy <br>
+    * Also, compare the optimized vs non-optimized block (same block) to compute accuracy <br>
+    * Pair Programming - Driver: Junaid Hashmi, Observer: Jeongwon Seo & Miao Miao <br> 
+* Total Meeting Time: 10PM - 12AM <br>
 * Commit: <br>
 * Additional Commit to Merge PR:<br>
     * <br>
 
-### Meeting minutes: meeting 3, iteration 8 of \# 
-* Date: 11/0?/2022 (?), ?PM, CST <br>
-* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
+### Meeting minutes: meeting 4, iteration 8 of \# 
+* Date: 11/10/2022 (Thursday), 2PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Simin Chen <br>
 * Target: <br>
 * Idea: <br>
-* Implementation:  <br>
-    * Pair Programming -  <br>
 * Action Item:  <br>
-* Total Meeting Time:  <br>
-* Commit: <br>
-* Additional Commit to Merge PR:<br>
-    * <br>
+* Total Meeting Time: 2PM - 3PM <br>
+* Commit: None <br>
+
+# Week 9
+
+### Meeting minutes: meeting 1, iteration 9 of \# 
+* Date: 11/11/2022 (Friday), 10AM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
+* Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
+* Idea: Receive any feedback to make sure the project is moving in the right direction <br>
+* Idea: <br>
+* Action Item:  <br>
+* Action Item:  <br>
+* Total Meeting Time: 10AM - 12PM <br>
+* Commit: None <br>
