@@ -358,12 +358,6 @@
 * Target: Start third session of pair programming on comparing statistics of optimization using a new dataset <br>
 * Idea: Complete assigned task <br>
 * Implementation:  <br>
-    * Download datasets and separate it into training (80%) to testing (20%) from etherscan repository <br>
-    * For training and testing, compile them with optimized & non-optimized flags <br>
-    * Train the model using the training dataset <br>
-    * Given a block in optimized datset, find most similar in non-optimized dataset <br>
-    * Compute similarity detection accuracy <br>
-    * Also, compare the optimized vs non-optimized block (same block) to compute accuracy <br>
     * Pair Programming - Driver: Junaid Hashmi, Observer: Jeongwon Seo & Miao Miao <br> 
 * Total Meeting Time: 10PM - 12AM <br>
 * Commit: <br>
