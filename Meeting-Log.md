@@ -355,22 +355,11 @@
 ### Meeting minutes: meeting 3, iteration 8 of \# 
 * Date: 11/09/2022 (Wednesday), 10PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
-* Target: Start third session of pair programming on comparing statistics of optimization using a new dataset <br>
+* Target: Start third session of pair programming on differentiating different contracts <br>
 * Idea: Complete assigned task <br>
-* Implementation:  <br>
+* Implementation: Look througha ll files in both white and blacklist directories and separate the good, bad, and the unknown contracts from "etherscan" <br>
     * Pair Programming - Driver: Junaid Hashmi, Observer: Jeongwon Seo & Miao Miao <br> 
 * Total Meeting Time: 10PM - 12AM <br>
-* Commit: <br>
-* Additional Commit to Merge PR:<br>
-    * <br>
-
-### Meeting minutes: meeting 4, iteration 8 of \# 
-* Date: 11/10/2022 (Thursday), 2PM, CST <br>
-* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Simin Chen <br>
-* Target: <br>
-* Idea: <br>
-* Action Item:  <br>
-* Total Meeting Time: 2PM - 3PM <br>
 * Commit: None <br>
 
 # Week 9
@@ -380,8 +369,13 @@
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
 * Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
 * Idea: Receive any feedback to make sure the project is moving in the right direction <br>
-* Idea: <br>
-* Action Item:  <br>
-* Action Item:  <br>
+* Action Item: Meet with Simin this weekend <br>
+    * Discuss model training approach and ideas about tuning the model <br>
+    * Hardware resources <br>
+    * Does he have anything we can use as a starting point for model tuning? <br>
+    * Discuss additional task from Prof. to compare two contracts for similarity <br>
+    * Ask for explanations on key asm2vec model training concepts in the paper <br>
+* Action Item: Compare statistics of optimization using a new dataset <br>
+* Action Item: Discuss and prepare iteration-2 Presentation Demo next Friday (11/18/2022) <br>
 * Total Meeting Time: 10AM - 12PM <br>
 * Commit: None <br>
