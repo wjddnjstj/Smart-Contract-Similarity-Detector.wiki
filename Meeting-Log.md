@@ -309,14 +309,6 @@
     * Figure out why all opcodes are producing empty strings <br>
     * Implement creation of cfg using radare2 <br>
     * Test block-testing method to see whether that produces a better result <br>
-* Action Item: Compare Statistics of Optimization Using a New Dataset <br>
-    * Github Repository provided by Simin: https://github.com/PrCatch/etherscan-0815-0914 <br>
-    * Download datasets and separate it into training (80%) to testing (20%) from etherscan repository <br>
-    * For training and testing, compile them with optimized & non-optimized flags <br>
-    * Train the model using the training dataset <br>
-    * Given a block in optimized datset, find most similar in non-optimized dataset <br>
-    * Compute similarity detection accuracy <br>
-    * Also, compare the optimized vs non-optimized block (same block) to compute accuracy <br>
 * Total Meeting Time: 2PM - 4PM <br>
 * Commit: None <br>
 
@@ -386,9 +378,50 @@
 * Target: Meet with Simin to discuss any issues or problems we're facing <br>
 * Idea: Receive any feedback to make sure the project is moving in the right direction <br>
 * Implementation: Connect to the remote server that was set up by Simin <br>
-* Action Item: <br>
-* Action Item:  <br>
-* Action Item:  <br>
+* Action Item: Compare statistics of optimization using a new dataset provided by Simin <br>
+* Action Item: Compare Statistics of Optimization Using a New Dataset <br>
+    * Github Repository provided by Simin: https://github.com/PrCatch/etherscan-0815-0914 <br>
+    * Download datasets and separate it into training (80%) to testing (20%) from etherscan repository <br>
+    * For training and testing, compile them with optimized & non-optimized flags <br>
+    * Train the model using the training dataset <br>
+    * Given a block in optimized datset, find most similar in non-optimized dataset <br>
+    * Compute similarity detection accuracy <br>
+    * Also, compare the optimized vs non-optimized block (same block) to compute accuracy <br>
+* Action Item: Discuss and prepare for the iteration 2 demo <br>
 * Total Meeting Time: 11AM - 1PM <br>
-* Commit: None <br>
+* Commit: e3138ead471bfc232b959da9f18b2914c8c3a4d7 <br>
+* Additional Commit to Merge PR:<br>
+    * 3336d17869a65f5f5cd07695d0f97a50be621ef4 <br>
 
+### Meeting minutes: meeting 3, iteration 9 of \# 
+* Date: 11/17/2022 (Thursday), 5PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Simin Chen <br>
+* Target: Meet with Simin to update our weekly progress and receive feedback <br>
+* Idea: Receive any feedback to make sure the project is moving in the right direction <br>
+* Implementation: Add contract-level comparison <br>
+     * Pair programming: Driver - Miao Miao, Observers - Jeongwon Seo and Junaid Hashmi
+* Implementation: Prepare powerpoint presentation for the iteration 2 demo <br>
+* Action Item: Present iteration 2 demo and receive feedback from Dr. Yang <br>
+* Total Meeting Time: 5PM - 7:30PM <br>
+* Commit: 43bfd4cde4832fafa3cc7703d95529c322ff422e <br>
+* Additional Commit to Merge PR:<br>
+    * 6e025a7480618f5b915a205e5443a989033919de <br>
+
+# Week 10
+
+### Meeting minutes: meeting 1, iteration 10 of \# 
+* Date: 11/18/2022 (Friday), 10AM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
+* Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
+* Idea: Receive any feedback to make sure the project is moving in the right direction <br>
+* Idea: Present the iteration 2 demo and receive feedback for next week's tasks <br>
+* Action Item: Meet with Simin this weekend <br>
+    * Research more about where the randomness is coming from (gensim API infer_vector) <br>
+    * Figure out the threshold value to decide whether the contract is co-cloned or not <br>
+    * A better way to filter out invalid asm_2_vec code <br>
+* Action Item: Retrain the model using the modified version of the code <br>
+    * Evaluate whether the similarity results have improved or not <br>
+* Action Item: Discuss automation testing process <br>
+* Action Item: Discuss code coverage library and its implementation <br>
+* Total Meeting Time: 10AM - 12PM <br>
+* Commit: None <br>
