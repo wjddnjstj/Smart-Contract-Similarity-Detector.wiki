@@ -379,3 +379,16 @@
 * Action Item: Discuss and prepare iteration-2 Presentation Demo next Friday (11/18/2022) <br>
 * Total Meeting Time: 10AM - 12PM <br>
 * Commit: None <br>
+
+### Meeting minutes: meeting 2, iteration 9 of \# 
+* Date: 11/13/2022 (Sunday), 11AM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Simin Chen <br>
+* Target: Meet with Simin to discuss any issues or problems we're facing <br>
+* Idea: Receive any feedback to make sure the project is moving in the right direction <br>
+* Implementation: Connect to the remote server that was set up by Simin <br>
+* Action Item: <br>
+* Action Item:  <br>
+* Action Item:  <br>
+* Total Meeting Time: 11AM - 1PM <br>
+* Commit: None <br>
+
