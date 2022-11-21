@@ -425,3 +425,18 @@
 * Action Item: Discuss code coverage library and its implementation <br>
 * Total Meeting Time: 10AM - 12PM <br>
 * Commit: None <br>
+
+### Meeting minutes: meeting 2, iteration 10 of \# 
+* Date: 11/20/2022 (Sunday), 5PM, CST <br>
+* In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Simin Chen <br>
+* Target: Meet with Simin to ask questions that were brought up after ITR-2 Demo and come up with a better approach to solve our issues <br>
+* Idea: Receive any feedback to resolve issues <br>
+* Idea: Start on implementation of the new approach <br>
+* Implementation: Write a script to create two datasets (cloned or non-cloned) to determine whether they are the same or not. This will help in determining the threshold and evaluating our current approach in detecting smart contract clones. <br>
+     * Pair programming: Driver - Jeongwon Seo, Observers - Miao Miao and Junaid Hashmi
+* Action Item: Retrain the model using the modified version of the code <br>
+    * Evaluate whether the similarity results have improved or not <br>
+* Action Item: Discuss automation testing process <br>
+* Action Item: Discuss code coverage library and its implementation <br>
+* Total Meeting Time: 5PM - 7:45PM <br>
+* Commit: None <br>
