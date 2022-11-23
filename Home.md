@@ -6,6 +6,8 @@ Welcome to the Smart-Contract-Similarity-Detector wiki!
 
 * [Meeting Log](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/wiki/Meeting-Log)
 
+* [Risk Management](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/wiki/Risk-Management)
+
 **Documentations**
 
 * [Team Contract](https://docs.google.com/document/d/1Wuuo704f90fG7aq08RMBZY2FR6p0JNJKFHju2eeJySo/edit?usp=sharing)
