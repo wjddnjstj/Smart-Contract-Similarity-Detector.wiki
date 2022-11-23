@@ -50,7 +50,8 @@
 * Target: Set up Github Repository, discuss the implementation logic of the project, start pair programming to implement refactoring of the methods (prepare_data.py) 
 * Idea: Build a starting foundation of the project 
 * Implementation: Look through the required Python libraries and install them using PyCharm 
-* Implementation: Start refactoring compile_source_project method to implement optimization via pair programming = Miao (driver), Jeongwon and Junaid (observers) using MS Teams 
+* Implementation: Start refactoring compile_source_project method to implement optimization via pair programming 
+    * Pair Programming - Driver: Miao Miao, Observer: Jeongwon Seo & Junaid Hashmi
 * Action Item: Start working on our individual tasks regarding the script 
 * Total Meeting Time: 5PM-8PM 
 * Commit:
@@ -93,7 +94,8 @@
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi <br>
 * Target: Pair programming to write a function to reformat bin and bin-runtime in utils.py file <br>
 * Idea: Refactoring code for the project <br>
-* In this meeting, Junaid was the driver while Miao and Jeongwon were the observers for the pair programming session <br>
+* Implementation: Modular function to reformat bin and bin-runtime in utils.py <br>
+    * Pair Programming - Driver: Junaid Hashmi, Observer: Jeongwon Seo & Miao Miao <br>
 * Action Item: Ask the stakeholder how to refactor the overall script in order to automate the hardcoded process of .bin to .bin.bin conversion using rax2; responsibility Junaid <br>
 * Total Meeting Time: 2PM - 4PM <br>
 * Commit: 
@@ -176,9 +178,10 @@
 ### Meeting minutes: meeting 2, iteration 5 of \# 
 * Date: 10/14/2022 (Friday), 7PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
-* Target: Implement asm_2_vec function (pair programming - driver: Miao Miao, observers: Jeongwon Seo, Junaid Hashmi) <br>
+* Target: Implement asm_2_vec function <br>
 * Idea: Start making progress on the implementation based on the newly reformed codebase <br>
 * Implementation: Implement a preliminary asm_2_vec function and make sure it produces the correct set out output files <br>
+    * Pair Programming - Driver: Miao Miao, Observer: Jeongwon Seo & Junaid Hashmi <br>
 * Action Item: Hold another meeting on Sunday to:
     * Go over our understanding of the reading materials
     * Discuss and create weekly tasks <br>
@@ -208,9 +211,10 @@
 ### Meeting minutes: meeting 4, iteration 5 of \#
 * Date: 10/20/2022 (Thursday), 2PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
-* Target: Pair programming to modify train_model and test_model functions in smart_contract.py and database.py files (pair programming - driver: Jeongwon Seo, observers: Miao Miao, Junaid Hashmi) <br>
+* Target: Pair programming to modify train_model and test_model functions in smart_contract.py and database.py files <br>
 * Idea: To understand what the output of the values that represent the similarities of the inputs (testing data vs. training data) using the Doc2Vec model (gensim library) and how to implement one based on the concepts of asm2vec <br>
 * Implementation: Training and testing Doc2Vec model using the gensim library <br>
+    * Pair Programming - Driver: Jeongwon Seo, Observer: Junaid Hashmi & Miao Miao <br>
 * Action Item: Meet with Simin or Dr. Yang tomorrow to raise concerns and ask questions to proceed to the next steps <br>
 * Total Meeting Time: 2PM - 4PM <br>
 * Commit: 
@@ -431,11 +435,10 @@
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Simin Chen <br>
 * Target: Meet with Simin to ask questions that were brought up after ITR-2 Demo and come up with a better approach to solve our issues <br>
 * Idea: Receive any feedback to resolve issues <br>
-* Idea: Start on implementation of the new approach <br>
-* Implementation: Write a script to create two datasets (cloned or non-cloned) to determine whether they are the same or not. This will help in determining the threshold and evaluating our current approach in detecting smart contract clones. <br>
-     * Pair programming: Driver - Jeongwon Seo, Observers - Miao Miao and Junaid Hashmi
+* Idea: Brainstorm on implementing the probability density function and setting a threshold <br>
 * Action Item: Retrain the model using the modified version of the code <br>
     * Evaluate whether the similarity results have improved or not <br>
+* Action Item: Start implementation of the new approached discussed with Simin <br>
 * Action Item: Discuss automation testing process <br>
 * Action Item: Discuss code coverage library and its implementation <br>
 * Total Meeting Time: 5PM - 7:45PM <br>
