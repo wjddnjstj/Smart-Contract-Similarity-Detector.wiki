@@ -443,3 +443,21 @@
 * Action Item: Discuss code coverage library and its implementation <br>
 * Total Meeting Time: 5PM - 7:45PM <br>
 * Commit: None <br>
+
+### Meeting minutes: meeting 3, iteration 10 of \# 
+* Date: 11/23/2022 (Wednesday), 3:30PM, CST <br>
+* In Attendance: Miao Miao, Jeongwon Seo <br>
+* Target: Pair program on the new implementation approach discussed with Simin during the last meeting <br>
+* Idea: Get improved set of results and have a more succinct flow throughout the code <br>
+* Idea: Start working on the documentations needed for the final submission <br>
+* Implementation: Modified format_opcode function <br>
+* Implementation: Implement a new flow of comparing the similarity values using project-level and contract-level testing and produce a probability density function for both level testing to find the threshold of similarity values <br>
+    * Pair Programming: Driver - Jeongwon Seo, Observer - Miao Miao
+* Implementation: Implement revision of ASM2VEC model to follow the revised flow in DOC2VEC model <br>
+    * Pair Programming: Driver - Miao Miao, Observer - Jeongwon Seo
+* Action Item: Discuss automation testing process <br>
+* Action Item: Discuss code coverage library and its implementation <br>
+* Total Meeting Time: 3:30PM - 6:50PM <br>
+* Commit:
+    * 98147d6f9e12ecd4fbd89cff2743d6b32707ced5 <br>
+    * 44c27d324c5e455b70f8f340765aaa28d2a8ff09 <br>
