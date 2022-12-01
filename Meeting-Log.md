@@ -1,6 +1,6 @@
 # Week 1 
 
-### Meeting minutes: meeting 1, iteration 1 of \#
+### Meeting minutes: meeting 1, iteration 1 of 11
 
 * Date: 09/16/2022 (Friday), 10AM, CST <br>
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi <br>
@@ -13,7 +13,7 @@
 * Total Meeting Time: 10AM – 12PM <br>
 * Commit: None <br>
 
-### Meeting minutes: meeting 2, iteration 1 of \# 
+### Meeting minutes: meeting 2, iteration 1 of 11 
 
 * Date: 09/22/2022 (Thursday), 2PM, CST <br>
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Simin Chen <br>
@@ -30,7 +30,7 @@
 
 # Week 2 
 
-### Meeting minutes: meeting 1, iteration 2 of \# 
+### Meeting minutes: meeting 1, iteration 2 of 11 
 
 * Date: 09/23/2022 (Friday), 10AM, CST <br>
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Dr. Wei Yang <br>
@@ -43,7 +43,7 @@
 * Total Meeting Time: 10AM - 12PM <br>
 * Commit: None <br>
 
-### Meeting minutes: meeting 2, iteration 2 of \# 
+### Meeting minutes: meeting 2, iteration 2 of 11 
 
 * Date: 09/25/2022 (Sunday), 5PM, CST 
 * In Attendance: Jeongwon Seo, Miao Miao 
@@ -59,7 +59,7 @@
     * F2dd6c2acb1059b3c9c0097b8cbdc31597b9fcb4 
     * 1a8093069c919fc1bf5332dff170edec4a0c0dae 
 
-### Meeting minutes: meeting 3 iteration 2 of \# 
+### Meeting minutes: meeting 3 iteration 2 of 11 
 
 * Date: 09/29/2022 (Thursday), 2PM, CST <br>
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Simin Cheng <br>
@@ -76,7 +76,7 @@
 
 # Week 3 
 
-### Meeting minutes: meeting 1, iteration 3 of \# 
+### Meeting minutes: meeting 1, iteration 3 of 11 
 * Date: 09/30/2022 (Friday), 10AM, CST <br>
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Dr. Wei Yang <br>
 * Target: Sync up project progress with the stakeholder and set weekly meeting schedules <br>
@@ -89,7 +89,7 @@
 * Total Meeting Time: 10AM - 12PM <br>
 * Commit: None <br>
 
-### Meeting minutes: meeting 2, iteration 3 of \# 
+### Meeting minutes: meeting 2, iteration 3 of 11 
 * Date: 10/01/2022 (Saturday), 2PM, CST <br>
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi <br>
 * Target: Pair programming to write a function to reformat bin and bin-runtime in utils.py file <br>
@@ -102,7 +102,7 @@
     * 341b3a999622b0dda328257434ca0b3ce99e31e9 <br>
 * Note: We will have a commit pushed as soon as we talk to our stakeholder regarding our issues and confusions
 
-### Meeting minutes: meeting 3, iteration 3 of \# 
+### Meeting minutes: meeting 3, iteration 3 of 11 
 * Date: 10/06/2022 (Thursday), 2PM, CST <br>
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi <br>
 * Target: Pair programming to implement a function to reformat compiled .opcode files <br>
@@ -120,7 +120,7 @@
 
 # Week 4
 
-### Meeting minutes: meeting 1, iteration 4 of \# 
+### Meeting minutes: meeting 1, iteration 4 of 11 
 * Date: 10/07/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Simin Chen <br>
 * Target: Meet Simin to address project questions and structure <br>
@@ -133,7 +133,7 @@
 * Additional Commits to Merge PRs: 
     * 5ae1abd63d0ea4c8550e4e306634f54e83729ea6 <br>
 
-### Meeting minutes: meeting 2, iteration 4 of \# 
+### Meeting minutes: meeting 2, iteration 4 of 11 
 * Date: 10/08/2022 (Saturday), 2PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
 * Target: To break down this week's tasks and re-establish Github repository <br>
@@ -164,7 +164,7 @@
 
 # Week 5
 
-### Meeting minutes: meeting 1, iteration 5 of \# 
+### Meeting minutes: meeting 1, iteration 5 of 11
 * Date: 10/14/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
 * Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
@@ -175,7 +175,7 @@
 * Total Meeting Time: 10AM - 11AM <br>
 * Commit: None <br>
 
-### Meeting minutes: meeting 2, iteration 5 of \# 
+### Meeting minutes: meeting 2, iteration 5 of 11 
 * Date: 10/14/2022 (Friday), 7PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
 * Target: Implement asm_2_vec function <br>
@@ -191,7 +191,7 @@
 * Additional Commit to Merge PR:
     * 87f6789159edebf3f8c86554e6d95a0297e1f6e1
 
-### Meeting minutes: meeting 3, iteration 5 of \#
+### Meeting minutes: meeting 3, iteration 5 of 11
 * Date: 10/16/2022 (Sunday), 2PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
 * Target: To break down this week's tasks <br>
@@ -208,7 +208,7 @@
 * Total Meeting Time: 2PM - 3PM <br>
 * Commit: None <br>
 
-### Meeting minutes: meeting 4, iteration 5 of \#
+### Meeting minutes: meeting 4, iteration 5 of 11
 * Date: 10/20/2022 (Thursday), 2PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
 * Target: Pair programming to modify train_model and test_model functions in smart_contract.py and database.py files <br>
@@ -224,7 +224,7 @@
 
 # Week 6
 
-### Meeting minutes: meeting 1, iteration 6 of \# 
+### Meeting minutes: meeting 1, iteration 6 of 11 
 * Date: 10/14/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
 * Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
@@ -234,7 +234,7 @@
 * Total Meeting Time: 10AM - 12PM <br>
 * Commit: None <br>
 
-### Meeting minutes: meeting 2, iteration 6 of \#
+### Meeting minutes: meeting 2, iteration 6 of 11
 * Date: 10/23/2022 (Sunday), 2PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
 * Target: Pair programming to: <br>
@@ -257,7 +257,7 @@
     * b1a3074e696edf498dd151248d32a9390ae355d4
     * 6ebdb72bcb9ef2b2191d59c17591f59558678c04
 
-### Meeting minutes: meeting 3, iteration 6 of \#
+### Meeting minutes: meeting 3, iteration 6 of 11
 * Date: 10/23/2022 (Sunday), 2PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
 * Target: Pair programming to improve the accuracy of similarity results <br>
@@ -279,7 +279,7 @@
 
 # Week 7
 
-### Meeting minutes: meeting 1, iteration 7 of \# 
+### Meeting minutes: meeting 1, iteration 7 of 11 
 * Date: 10/28/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
 * Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
@@ -290,7 +290,7 @@
 * Total Meeting Time: 10AM - 12PM <br>
 * Commit: None <br>
 
-### Meeting minutes: meeting 2, iteration 7 of \# 
+### Meeting minutes: meeting 2, iteration 7 of 11 
 * Date: 11/02/2022 (Wednesday), 7PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
 * Target: Compare similarity statistics between DOC_2_VEC and ASM_2_VEC models <br>
@@ -303,7 +303,7 @@
 * Additional Commit to Merge PR:<br>
     * 7c089d30d064405e0842bbaf532196e6cba8eb98 <br>
 
-### Meeting minutes: meeting 3, iteration 7 of \# 
+### Meeting minutes: meeting 3, iteration 7 of 11 
 * Date: 11/03/2022 (Thursday), 2PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Simin Chen <br>
 * Target: Update the stakeholder on our progress, receive feedback, and raise any concerns or questions that needed to be resolved <br>
@@ -318,7 +318,7 @@
 
 # Week 8
 
-### Meeting minutes: meeting 1, iteration 8 of \# 
+### Meeting minutes: meeting 1, iteration 8 of 11 
 * Date: 11/04/2022 (Friday), 4:30PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
 * Target: Assign this week's tasks <br>
@@ -334,7 +334,7 @@
 * Additional Commit to Merge PR: <br>
     * 2f726de15d2ec2e1c76ff253b5e63f801062afd1 <br>
 
-### Meeting minutes: meeting 2, iteration 8 of \# 
+### Meeting minutes: meeting 2, iteration 8 of 11
 * Date: 11/06/2022 (Sunday), 8PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
 * Target: Start second session of pair programming on reformatting ASM_2_Vec Implementation<br>
@@ -348,7 +348,7 @@
 * Additional Commit to Merge PR:<br>
     * b42bf9d7c457114333195d4ed12d7f7942122dd6 <br>
 
-### Meeting minutes: meeting 3, iteration 8 of \# 
+### Meeting minutes: meeting 3, iteration 8 of 11 
 * Date: 11/09/2022 (Wednesday), 10PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
 * Target: Start third session of pair programming on differentiating different contracts <br>
@@ -360,7 +360,7 @@
 
 # Week 9
 
-### Meeting minutes: meeting 1, iteration 9 of \# 
+### Meeting minutes: meeting 1, iteration 9 of 11 
 * Date: 11/11/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
 * Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
@@ -376,7 +376,7 @@
 * Total Meeting Time: 10AM - 12PM <br>
 * Commit: None <br>
 
-### Meeting minutes: meeting 2, iteration 9 of \# 
+### Meeting minutes: meeting 2, iteration 9 of 11 
 * Date: 11/13/2022 (Sunday), 11AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Simin Chen <br>
 * Target: Meet with Simin to discuss any issues or problems we're facing <br>
@@ -397,7 +397,7 @@
 * Additional Commit to Merge PR:<br>
     * 3336d17869a65f5f5cd07695d0f97a50be621ef4 <br>
 
-### Meeting minutes: meeting 3, iteration 9 of \# 
+### Meeting minutes: meeting 3, iteration 9 of 11 
 * Date: 11/17/2022 (Thursday), 5PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Simin Chen <br>
 * Target: Meet with Simin to update our weekly progress and receive feedback <br>
@@ -413,7 +413,7 @@
 
 # Week 10
 
-### Meeting minutes: meeting 1, iteration 10 of \# 
+### Meeting minutes: meeting 1, iteration 10 of 11
 * Date: 11/18/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
 * Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
@@ -430,7 +430,7 @@
 * Total Meeting Time: 10AM - 12PM <br>
 * Commit: None <br>
 
-### Meeting minutes: meeting 2, iteration 10 of \# 
+### Meeting minutes: meeting 2, iteration 10 of 11
 * Date: 11/20/2022 (Sunday), 5PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Simin Chen <br>
 * Target: Meet with Simin to ask questions that were brought up after ITR-2 Demo and come up with a better approach to solve our issues <br>
@@ -444,7 +444,7 @@
 * Total Meeting Time: 5PM - 7:45PM <br>
 * Commit: None <br>
 
-### Meeting minutes: meeting 3, iteration 10 of \# 
+### Meeting minutes: meeting 3, iteration 10 of 11
 * Date: 11/23/2022 (Wednesday), 3:30PM, CST <br>
 * In Attendance: Miao Miao, Jeongwon Seo <br>
 * Target: Pair program on the new implementation approach discussed with Simin during the last meeting <br>
@@ -461,3 +461,8 @@
 * Commit:
     * 98147d6f9e12ecd4fbd89cff2743d6b32707ced5 <br>
     * 44c27d324c5e455b70f8f340765aaa28d2a8ff09 <br>
+
+# Week 11
+
+### Meeting minutes: meeting 1, iteration 11 of 11
+
