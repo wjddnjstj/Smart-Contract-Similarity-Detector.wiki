@@ -1,16 +1,16 @@
 # Iteration 1
 
-## Week 1 
+### Week 1 
 
 ### Meeting minutes: meeting 1, iteration 1 of 3
 
 * Date: 09/16/2022 (Friday), 10AM, CST <br>
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi <br>
 * Target: Breakdown tasks and meet with Simin (staff supervisor) <br>
-* Idea: Understanding what needs to be done by next week  <br>
+* Idea: Understanding what needs to be done by next Week   <br>
 * Implementation: Set up Github repository and grant access as collaborators to stakeholders <br>
 * Action Item: Complete setting up Wiki page on Github by tonight; responsibility Jeongwon <br>
-* Action Item: Set up environments (solc, radare2) by the weekend; responsibility all team members <br>
+* Action Item: Set up environments (solc, radare2) by the Week end; responsibility all team members <br>
 * Action Item: Start implementation of translating input into bytecode before our next meeting (TBD); responsibility all team members <br>
 * Total Meeting Time: 10AM – 12PM <br>
 * Commit: None <br>
@@ -30,14 +30,14 @@
 
 ***
 
-# Week 2 
+### Week 2 
 
 ### Meeting minutes: meeting 1, iteration 1 of 3 
 
 * Date: 09/23/2022 (Friday), 10AM, CST <br>
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Dr. Wei Yang <br>
-* Target: Sync up project progress with the stakeholder and set weekly meeting schedules <br>
-* Idea: Break down tasks for the following week <br>
+* Target: Sync up project progress with the stakeholder and set Week ly meeting schedules <br>
+* Idea: Break down tasks for the following Week  <br>
 * Action Item: Optimization Method and Display Error Message via pair programming; responsibility Miao <br>
 * Action Item: Research Solc –help menu and implement script for parsing opcode and operands; responsibility Jeongwon <br>
 * Action Item: Write a function to reformat bin and bin-runtime; responsibility Junaid <br>
@@ -65,7 +65,7 @@
 
 * Date: 09/29/2022 (Thursday), 2PM, CST <br>
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Simin Cheng <br>
-* Target: Sync up project progress with the stakeholder and discuss tasks of the following week <br>
+* Target: Sync up project progress with the stakeholder and discuss tasks of the following Week  <br>
 * Idea: Make sure the team is getting the tasks done on time and on schedule. Get approval from the stakeholder <br>
 * Action Item: Make changes to error log --> produce CSV: input, output, error in logfile to show a quick status to the user; responsibility Miao <br>
 * Action Item: Make changes to reformatting opcode --> use decomplile.py file as a dictionary when parsing through the generated opcode for formatting; responsibility Jeongwon <br>
@@ -76,13 +76,13 @@
 
 ***
 
-# Week 3 
+## Week 3 
 
 ### Meeting minutes: meeting 1, iteration 1 of 3 
 * Date: 09/30/2022 (Friday), 10AM, CST <br>
 * In Attendance: Jeongwon Seo, Miao Miao, Junaid Hashmi, Dr. Wei Yang <br>
-* Target: Sync up project progress with the stakeholder and set weekly meeting schedules <br>
-* Idea: Break down tasks for the following week <br>
+* Target: Sync up project progress with the stakeholder and set Week ly meeting schedules <br>
+* Idea: Break down tasks for the following Week  <br>
 * Action Item: Optimization Method and Display Error Message via pair programming; responsibility Miao <br>
 * Action Item: Research Solc –help menu and implement script for parsing opcode and operands; responsibility Jeongwon <br>
 * Action Item: Raise issue on github/solidity for formatting opcode automatically --> However, the answers did not help and we decided to manually create a method of our own for the scope of this project <br>
@@ -111,7 +111,7 @@
 * Target: To sync up with each other and resolve any confusions regarding the reading materials and prepared questions to ask the stakeholder tomorrow (10/07/2022) <br>
 * Idea: Refactoring code for the project <br>
 * Action Item: Meet with the stakeholder tomorrow in class (10/07/2022 @ 12PM) to resolve any confusions <br>
-* Action Item: break down tasks for the following week <br>
+* Action Item: break down tasks for the following Week  <br>
 * Total Meeting Time: 2PM - 4PM <br>
 * Commit: 
     * [1a15075ed8f759b4fc1574428174902910bd3621 ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/1a15075ed8f759b4fc1574428174902910bd3621) <br>
@@ -120,13 +120,13 @@
     * [de5289f75aec1a8fdffae87d3eb609205d6d2f12 ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/de5289f75aec1a8fdffae87d3eb609205d6d2f12) <br>
     * [c9af22e021dde4bfda352728c254740b2a5d9d07 ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/c9af22e021dde4bfda352728c254740b2a5d9d07) <br>
 
-# Week 4
+## Week 4
 
 ### Meeting minutes: meeting 1, iteration 1 of 3 
 * Date: 10/07/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Simin Chen <br>
 * Target: Meet Simin to address project questions and structure <br>
-* Idea: Clarify coding structure and set next week goals <br>
+* Idea: Clarify coding structure and set next Week  goals <br>
 * Action Item: Hold a meeting to set up all project related code files and their structure <br>
 * Action Item:  Move current functions into Smart Contract Class <br>
 * Action Item:  Start work on similarity comparison code <br>
@@ -138,7 +138,7 @@
 ### Meeting minutes: meeting 2, iteration 1 of 3 
 * Date: 10/08/2022 (Saturday), 2PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
-* Target: To break down this week's tasks and re-establish Github repository <br>
+* Target: To break down this Week 's tasks and re-establish Github repository <br>
 * Idea: Sync-up with team members to ensure everyone understands current progress <br>
 * Implementation: Re-establishing github repository on a new project structure discussed with Simin yesterday => Smart Contract and DB Classes
 * Action Item:  Familiarize existing scripts and fully understand what a CFG is and its corresponding instructions. <br>
@@ -164,12 +164,12 @@
 * Additional Commit to Merge PR:
     * [03772e4d8a48a6503e3664958f4f04d38c261d61 ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/03772e4d8a48a6503e3664958f4f04d38c261d61) <br>
 
-# Week 5
+## Week 5
 
 ### Meeting minutes: meeting 1, iteration 1 of 3 
 * Date: 10/14/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
-* Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
+* Target: Meet with Dr. Yang to update our Week ly progress and receive feedback <br>
 * Idea: Receive any feedback to make sure the project is moving in the right direction <br>
 * Action Item: Wait for Simin's response to the questions we came up with regarding our understanding of the readings and concepts <br>
 * Action Item: Wait for additional feedback regarding our newly refactored codebase <br>
@@ -186,7 +186,7 @@
     * Pair Programming - Driver: Miao Miao, Observer: Jeongwon Seo & Junaid Hashmi <br>
 * Action Item: Hold another meeting on Sunday to:
     * Go over our understanding of the reading materials
-    * Discuss and create weekly tasks <br>
+    * Discuss and create Week ly tasks <br>
 * Total Meeting Time: 7PM - 9PM <br>
 * Commit: 
     * [cdaa70d9f5d79f0a8c52331ec457a95bb5671dec ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/cdaa70d9f5d79f0a8c52331ec457a95bb5671dec) <br>
@@ -196,8 +196,8 @@
 ### Meeting minutes: meeting 3, iteration 1 of 3 
 * Date: 10/16/2022 (Sunday), 2PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
-* Target: To break down this week's tasks <br>
-* Idea: To set this week's goals to make good progress <br>
+* Target: To break down this Week 's tasks <br>
+* Idea: To set this Week 's goals to make good progress <br>
 * Action Item: Review section 4.2 of the ASM2VEC paper to gain a better understanding of how the model is trained by Tuesday October 18, 2022<br>
 * Action Item: Review test_model function by Tuesday October 18, 2022 <br>
     * Take a closer look at the compute_sim function and understand the functionalities <br>
@@ -224,12 +224,12 @@
 * Additional Commit to Merge PR:
     * [5e1a01ad238da850858c3cfd3036e78b733e53ab ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/5e1a01ad238da850858c3cfd3036e78b733e53ab) <br>
 
-# Week 6
+## Week 6
 
 ### Meeting minutes: meeting 1, iteration 1 of 3 
 * Date: 10/14/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
-* Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
+* Target: Meet with Dr. Yang to update our Week ly progress and receive feedback <br>
 * Idea: Receive any feedback to make sure the project is moving in the right direction <br>
 * Action Item: Prepare demo for next class <br>
 * Action Item: Meet with Simin (as soon as possible) to raise concerns and ask questions to proceed to the next steps <br>
@@ -281,12 +281,12 @@
 
 # Iteration 2
 
-# Week 7
+## Week 7
 
 ### Meeting minutes: meeting 1, iteration 2 of 3 
 * Date: 10/28/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
-* Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
+* Target: Meet with Dr. Yang to update our Week ly progress and receive feedback <br>
 * Idea: Receive any feedback to make sure the project is moving in the right direction <br>
 * Idea: Give a demo to the class and receive feedback <br>
 * Action Item: Compare between optimized vs. non-optimized versions of solc compiler <br>
@@ -313,7 +313,7 @@
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Simin Chen <br>
 * Target: Update the stakeholder on our progress, receive feedback, and raise any concerns or questions that needed to be resolved <br>
 * Idea: Receive any feedback to make sure the project is moving in the right direction <br>
-* Idea: Understand what we have to do next week and break down tasks <br>
+* Idea: Understand what we have to do next Week  and break down tasks <br>
 * Action Item: Fine-Grained version of calculating similarities <br>
     * Figure out why all opcodes are producing empty strings <br>
     * Implement creation of cfg using radare2 <br>
@@ -321,12 +321,12 @@
 * Total Meeting Time: 2PM - 4PM <br>
 * Commit: None <br>
 
-# Week 8
+## Week 8
 
 ### Meeting minutes: meeting 1, iteration 2 of 3
 * Date: 11/04/2022 (Friday), 4:30PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo <br>
-* Target: Assign this week's tasks <br>
+* Target: Assign this Week 's tasks <br>
 * Target: Start pair programming on the implementation of CFG using radare2 <br>
 * Idea: Discuss what was talked about in class with Dr.Yang after giving a short demo <br>
 * Idea: Give a demo to the class and receive feedback <br>
@@ -365,14 +365,14 @@
 * Total Meeting Time: 10PM - 12AM <br>
 * Commit: None <br>
 
-# Week 9
+## Week 9
 
 ### Meeting minutes: meeting 1, iteration 2 of 3
 * Date: 11/11/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
-* Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
+* Target: Meet with Dr. Yang to update our Week ly progress and receive feedback <br>
 * Idea: Receive any feedback to make sure the project is moving in the right direction <br>
-* Action Item: Meet with Simin this weekend <br>
+* Action Item: Meet with Simin this Week end <br>
     * Discuss model training approach and ideas about tuning the model <br>
     * Hardware resources <br>
     * Does he have anything we can use as a starting point for model tuning? <br>
@@ -408,7 +408,7 @@
 ### Meeting minutes: meeting 3, iteration 2 of 3
 * Date: 11/17/2022 (Thursday), 5PM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Simin Chen <br>
-* Target: Meet with Simin to update our weekly progress and receive feedback <br>
+* Target: Meet with Simin to update our Week ly progress and receive feedback <br>
 * Idea: Receive any feedback to make sure the project is moving in the right direction <br>
 * Implementation: Add contract-level comparison <br>
      * Pair programming: Driver - Miao Miao, Observers - Jeongwon Seo and Junaid Hashmi
@@ -422,15 +422,15 @@
 
 # Iteration 3
 
-# Week 10
+## Week 10
 
 ### Meeting minutes: meeting 1, iteration 3 of 3
 * Date: 11/18/2022 (Friday), 10AM, CST <br>
 * In Attendance: Miao Miao, Junaid Hashmi, Jeongwon Seo, Dr. Wei Yang <br>
-* Target: Meet with Dr. Yang to update our weekly progress and receive feedback <br>
+* Target: Meet with Dr. Yang to update our Week ly progress and receive feedback <br>
 * Idea: Receive any feedback to make sure the project is moving in the right direction <br>
-* Idea: Present the iteration 2 demo and receive feedback for next week's tasks <br>
-* Action Item: Meet with Simin this weekend <br>
+* Idea: Present the iteration 2 demo and receive feedback for next Week 's tasks <br>
+* Action Item: Meet with Simin this Week end <br>
     * Research more about where the randomness is coming from (gensim API infer_vector) <br>
     * Figure out the threshold value to decide whether the contract is co-cloned or not <br>
     * A better way to filter out invalid asm_2_vec code <br>
@@ -473,7 +473,7 @@
     * [98147d6f9e12ecd4fbd89cff2743d6b32707ced5 ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/98147d6f9e12ecd4fbd89cff2743d6b32707ced5) <br>
     * [44c27d324c5e455b70f8f340765aaa28d2a8ff09 ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/44c27d324c5e455b70f8f340765aaa28d2a8ff09) <br>
 
-# Week 11
+## Week 11
 
 ### Meeting minutes: meeting 1, iteration 3 of 3
 * Date: 11/26/2022 (Saturday), 5PM, CST <br>
