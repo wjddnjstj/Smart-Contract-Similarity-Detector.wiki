@@ -1,4 +1,6 @@
-# Week 1 
+# Iteration 1
+
+## Week 1 
 
 ### Meeting minutes: meeting 1, iteration 1 of 3
 
@@ -277,6 +279,8 @@
 * Additional Commit to Merge PR:
     * [912c20a250e005e9537fa3c6480d381673a57720 ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/912c20a250e005e9537fa3c6480d381673a57720) <br>
 
+# Iteration 2
+
 # Week 7
 
 ### Meeting minutes: meeting 1, iteration 2 of 3 
@@ -415,6 +419,8 @@
     * [43bfd4cde4832fafa3cc7703d95529c322ff422e ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/43bfd4cde4832fafa3cc7703d95529c322ff422e) <br>
 * Additional Commit to Merge PR:<br>
     * [6e025a7480618f5b915a205e5443a989033919de ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/6e025a7480618f5b915a205e5443a989033919de) <br>
+
+# Iteration 3
 
 # Week 10
 
