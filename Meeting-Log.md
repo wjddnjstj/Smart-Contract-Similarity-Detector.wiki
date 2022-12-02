@@ -547,7 +547,7 @@
     * [1419cf82b00a7869ce3c51c22e9b12ea623c479c ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/1419cf82b00a7869ce3c51c22e9b12ea623c479c) <br>
     * [c62af742b576bf942002817d7eb4eb823dbdd38f ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/c62af742b576bf942002817d7eb4eb823dbdd38f) <br>
 
-### Meeting minutes: meeting 6.1, iteration 3 of 3
+### Meeting minutes: meeting 6-1, iteration 3 of 3
 * Date: 12/01/2022 (Thursday), 2PM, CST <br>
 * In Attendance: Miao Miao, Jeongwon Seo, Junaid Hashmi, Simin Chen <br>
 * Target: Review the overview of the project demo presentation and get feedback from Simin <br>
@@ -556,7 +556,7 @@
 * Total Meeting Time: 2PM - 3PM <br>
 * Commit: None <br>
 
-### Meeting minutes: meeting 6.2, iteration 3 of 3
+### Meeting minutes: meeting 6-2, iteration 3 of 3
 * Date: 12/01/2022 (Thursday), 3PM, CST <br>
 * In Attendance: Miao Miao, Jeongwon Seo <br>
 * Target:  Finish working on the documentations needed for the final submission <br>
@@ -565,3 +565,22 @@
 * Action Item: Set up Github Wiki and Repository for it to be submitted <br>
 * Total Meeting Time: 3PM - 6:30PM <br>
 * Commit: None <br>
+
+### Meeting minutes: meeting 6-3, iteration 3 of 3
+* Date: 12/01/2022 (Thursday), 8PM, CST <br>
+* In Attendance: Miao Miao, Jeongwon Seo, Junaid Hashmi <br>
+* Target: Modify the code and for the final tagged submission <br>
+* Idea: Wrap up Github Wiki and Repository for it to be submitted <br>
+* Idea: Wrap up documentation for final submission <br>
+* Total Meeting Time: 8PM - 12AM <br>
+* Commit: <br>
+    * [fcbd4586c025a6cc721c77c2ab42ca86ffdc1336 ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/fcbd4586c025a6cc721c77c2ab42ca86ffdc1336) <br>
+    * [b34ca0d45d2dbef410fc9a4fba570256ef34242f](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/b34ca0d45d2dbef410fc9a4fba570256ef34242f) <br>
+    * [e02694f8b0391f2dd5c611eb53ea9699f6fdd02e](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/e02694f8b0391f2dd5c611eb53ea9699f6fdd02e) <br>
+    * [dce8fede0c98f078876cb13b297f6f26ca2e27bf](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/dce8fede0c98f078876cb13b297f6f26ca2e27bf) <br>
+    * [58eae3d37d85a6780ab9afba175b67d12b54f990](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/58eae3d37d85a6780ab9afba175b67d12b54f990) <br>
+    * [3e2e0c6c98850a4437ffa661e5227c91d1accd99](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/3e2e0c6c98850a4437ffa661e5227c91d1accd99) <br>
+* Additional Commit to Merge PR: <br>
+    * [ee4f5f3bc3ca37c6b62079baf1c8a2b419cab2f8 ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/ee4f5f3bc3ca37c6b62079baf1c8a2b419cab2f8) <br>
+    * [ad678f1666a9b0ef1d6ed3869b9368897ee39617 ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/ad678f1666a9b0ef1d6ed3869b9368897ee39617) <br>
+    * [3154769083cb36f65ee759a554e74a8d3cbed73f ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/3154769083cb36f65ee759a554e74a8d3cbed73f) <br>
