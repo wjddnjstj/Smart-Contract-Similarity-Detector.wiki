@@ -2,6 +2,8 @@ Welcome to the Smart-Contract-Similarity-Detector wiki!
 
 **Table of Contents**
 
+* [Final Submission](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/wiki/Final-Submission)
+
 * [Team Members and Experience](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/wiki/team-members-and-experience)
 
 * [Meeting Log](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/wiki/Meeting-Log)
