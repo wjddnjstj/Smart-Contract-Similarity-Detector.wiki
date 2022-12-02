@@ -546,3 +546,22 @@
     * [4687f71584f71622b3b514ca21a851e247709e0a ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/4687f71584f71622b3b514ca21a851e247709e0a) <br>
     * [1419cf82b00a7869ce3c51c22e9b12ea623c479c ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/1419cf82b00a7869ce3c51c22e9b12ea623c479c) <br>
     * [c62af742b576bf942002817d7eb4eb823dbdd38f ](https://github.com/mileyseo/Smart-Contract-Similarity-Detector/tree/c62af742b576bf942002817d7eb4eb823dbdd38f) <br>
+
+### Meeting minutes: meeting 6.1, iteration 3 of 3
+* Date: 12/01/2022 (Thursday), 2PM, CST <br>
+* In Attendance: Miao Miao, Jeongwon Seo, Junaid Hashmi, Simin Chen <br>
+* Target: Review the overview of the project demo presentation and get feedback from Simin <br>
+* Action Item: Implement any changes or suggestions provided by Simin <br>
+* Action Item: Wrap up documentations for the final demo and deliverable <br>
+* Total Meeting Time: 2PM - 3PM <br>
+* Commit: None <br>
+
+### Meeting minutes: meeting 6.2, iteration 3 of 3
+* Date: 12/01/2022 (Thursday), 3PM, CST <br>
+* In Attendance: Miao Miao, Jeongwon Seo <br>
+* Target:  Finish working on the documentations needed for the final submission <br>
+* Idea: Implement any changes or suggestions provided by Simin <br>
+* Action Item: Tag the final version of the code <br>
+* Action Item: Set up Github Wiki and Repository for it to be submitted <br>
+* Total Meeting Time: 3PM - 6:30PM <br>
+* Commit: None <br>
